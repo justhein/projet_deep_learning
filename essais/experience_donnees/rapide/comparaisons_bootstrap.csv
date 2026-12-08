@@ -1,0 +1,6 @@
+comparaison,question,écart de macro-F1 (points),IC 95 %,part des rééchantillons où l'écart ≤ 0,graines
+E1 - E0,H1 : plus de MELD équilibré,8.0,+5.6 à +10.4,0.0,1 / 1
+E2 - E1,H1 : tout MELD,5.5,+3.3 à +7.7,0.0,1 / 1
+E3-100 - E2,H2 : M3ED traduit (100 %),-4.8,-6.9 à -2.7,1.0,1 / 1
+E3-50 - E2,H2 : meilleur palier (E3-50),-2.0,-3.7 à -0.2,0.989,1 / 1
+E3-mixte - E3-100,H3 : traduit dans toutes les émotions,0.8,-1.1 à +2.7,0.191,1 / 1

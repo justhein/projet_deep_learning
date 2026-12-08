@@ -1,0 +1,15 @@
+Emotion,source,E0,E1,E2,E3-50,E3-100,E3-mixte
+anger,M3ED (traduit),0,0,0,0,0,322
+anger,MELD,114,268,1109,1109,1109,1109
+disgust,M3ED (traduit),0,0,0,346,691,691
+disgust,MELD,114,268,271,271,271,271
+fear,M3ED (traduit),0,0,0,86,172,172
+fear,MELD,114,268,268,268,268,268
+joy,M3ED (traduit),0,0,0,0,0,322
+joy,MELD,114,268,1743,1743,1743,1743
+neutral,M3ED (traduit),0,0,0,0,0,322
+neutral,MELD,114,268,4710,4710,4710,4710
+sadness,M3ED (traduit),0,0,0,213,426,426
+sadness,MELD,114,268,683,683,683,683
+surprise,M3ED (traduit),0,0,0,0,0,322
+surprise,MELD,114,268,1205,1205,1205,1205

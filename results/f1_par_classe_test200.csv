@@ -1,0 +1,5 @@
+,neutral (n=96),joy (n=31),surprise (n=22),anger (n=26),sadness (n=16),disgust (n=5),fear (n=4)
+Pooling par prototypes (UniMER),55.3 ± 2.1,46.8 ± 0.9,32.2 ± 4.6,15.9 ± 1.6,18.8 ± 7.7,0.0 ± 0.0,0.0 ± 0.0
+Attention à une seule tête (référence),43.6 ± 15.1,38.8 ± 7.3,38.3 ± 12.7,21.6 ± 5.2,23.0 ± 5.7,8.7 ± 8.1,1.5 ± 2.6
+Référence 1 : gelé + régression logistique,54.4,22.2,5.0,25.0,17.6,0.0,0.0
+Référence 2 : gelé + régression logistique pondérée,51.4,22.2,9.5,22.2,16.7,0.0,0.0

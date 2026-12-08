@@ -1,0 +1,6 @@
+,exactitude,exactitude équilibrée,F1 pondéré,macro-F1
+Équilibré : Pooling par prototypes,34.5,33.7,37.8,28.7
+Équilibré : Une seule tête d'attention,45.5,43.8,49.6,38.3
+Équilibré : Moyenne + tête linéaire (TP),33.5,35.2,36.4,30.3
+Référence : Toujours neutral,48.0,14.3,31.1,9.3
+Référence : Gelé + régression logistique (entraînement équilibré),17.0,12.5,19.9,12.9

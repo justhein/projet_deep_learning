@@ -1,0 +1,6 @@
+,exactitude,F1 pondéré,macro-F1,macro-F1 dev
+Pooling par prototypes (UniMER),14.0 ± 4.3,14.7 ± 4.8,13.1 ± 3.1,17.4 ± 3.1
+Attention à une seule tête (référence),18.8 ± 5.5,20.1 ± 8.3,16.3 ± 4.3,18.3 ± 1.8
+Moyenne + tête linéaire (TP),13.5 ± 3.3,16.0 ± 4.7,11.7 ± 1.4,17.1 ± 2.7
+Référence 0 : toujours neutral,48.0,31.1,9.3,
+Référence 1 : gelé + régression logistique,35.5,34.7,17.7,

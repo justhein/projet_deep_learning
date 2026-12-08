@@ -1,0 +1,7 @@
+modèle,exactitude,F1 pondéré,macro-F1,F1 peur,F1 dégoût
+"Article (Gemma-3-12B, MELD complet, GPU)",71.1,70.7,58.7,39.6,48.1
+Référence : toujours neutral,48.5,31.7,9.3,0.0,0.0
+Référence : gelé + régression logistique,38.5,37.8,18.2,0.0,0.0
+TP : moyenne + tête linéaire,8.5,13.7,10.3,0.0,1.4
+UniMER-lite (pooling par prototypes),15.5,19.5,14.6,0.0,0.0
+Ablation : attention à une seule tête,11.5,14.4,11.1,0.0,0.0

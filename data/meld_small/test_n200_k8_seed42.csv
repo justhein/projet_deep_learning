@@ -1,0 +1,401 @@
+Dialogue_ID,Utterance_ID,Speaker,Emotion,Utterance,text,label
+158,5,Rachel,neutral,"Okay, okay. Umm, well ah, maybe he, maybe he feels awkward because you are my boss.","Contexte: Joanna: Did he call? Rachel: No. Sorry. Joanna: Why?! Why?! He said he’d call. Why hasn’t he called? Sophie: Maybe he’s intimated by really smart, strong, successful women. Joanna: Sophie, would you please climb out of my butt. Why hasn’t he called, Rachel? Why?
+Énoncé: Rachel: Okay, okay. Umm, well ah, maybe he, maybe he feels awkward because you are my boss.",0
+195,3,Monica,neutral,"It's okay. Chandler, are you afraid of me or something?","Contexte: Chandler: Okay look, don't...don't be mad okay? Chandler: But after I unpacked the boxes I wanted to do something nice for you, so, I-I-I cleaned the apartment. Chandler: So I moved everything around and then I forgot where it, where it went back and I'm sorry, I'm very sorry, I'm sorry, I'm sorry.
+Énoncé: Monica: It's okay. Chandler, are you afraid of me or something?",0
+22,10,Monica,anger,If you give up every time you'd have a fight with someone you'd never be with anyone longer than—Ohhh!,"Contexte: Chandler: I just came over to drop off…nothing. So that weekend kinda sucked, huh? Monica: Yeah, it did. Chandler: So, I guess this is over. Monica: What? Chandler: Well, y'know, you and me, it had to end sometime. Monica: Why, exactly? Chandler: Because of the weekend, we had a fight. Monica: Chandler that's crazy!
+Énoncé: Monica: If you give up every time you'd have a fight with someone you'd never be with anyone longer than—Ohhh!",3
+259,15,Chandler,anger,Is not.,"Contexte: Chandler: I’m not arguing with that. Monica: All right, I’ve heard enough. I’ve made my decision. Monica: You are both idiots. Monica: The joke is not funny, and it’s offensive to women, and doctors, and monkeys! Monica: You shouldn’t be arguing over who gets credit, you should be arguing over who gets blamed for inflicting this horrible joke upon the world! Monica: Now let it go! Monica: The joke sucks! Ross: It’s your joke.
+Énoncé: Chandler: Is not.",3
+253,7,Drew,surprise,"Oh, wait a second! I didn’t say I wasn’t free!","Contexte: Drew: I didn’t think you were gay. I do now. Chandler: See my friend-my friend, Rachel, she wants to be set up. Drew: Ahh, I just got out of a big relationship, I’m not looking for any thing serious. Chandler: Oh, y’know what, that might be okay even if it was just kind of a fling, that might be all right with Rachel. Mike: Whoa-whoa-whoa-whoa! Is this, hot Rachel, that you took to the Christmas party, Rachel? Chandler: Oh, by the way, that is her full name. Mike: Oh wow! I’m free for her!
+Énoncé: Drew: Oh, wait a second! I didn’t say I wasn’t free!",2
+167,8,Rachel,sadness,"Well, honey that was pretty obvious.","Contexte: Phoebe: Okay, umm, it's this tragic love story between Cathy and Heathcliff and umm, it takes place on like these really creepy mores in England. Phoebe: Which The Teacher: How would you characterize the theme of this book, uh let's see here , Rachel Green? Rachel: Umm, well I would have to say that it's a, it's tragic love story. The Teacher: Well, that's sort of a given, but yes. Anyone else? Rachel: Oh-oh-oh, symbolism! And uh, the-the uh, wildness of the mores, which The Teacher: Excellent! What Rachel has shrewdly observed here Phoebe: You completely stole my answer!
+Énoncé: Rachel: Well, honey that was pretty obvious.",4
+185,0,Ross,neutral,"Thanks for the coffee, or bedankt voor de koffie, Gunter.","Contexte: aucun
+Énoncé: Ross: Thanks for the coffee, or bedankt voor de koffie, Gunter.",0
+22,11,Chandler,neutral,"So, this isn't over?","Contexte: Monica: Yeah, it did. Chandler: So, I guess this is over. Monica: What? Chandler: Well, y'know, you and me, it had to end sometime. Monica: Why, exactly? Chandler: Because of the weekend, we had a fight. Monica: Chandler that's crazy! Monica: If you give up every time you'd have a fight with someone you'd never be with anyone longer than—Ohhh!
+Énoncé: Chandler: So, this isn't over?",0
+183,5,Joey,neutral,Okay?,"Contexte: Female Clerk: Can I help you? Joey: Uh yeah, where-where’s the guy who decides who’s pictures go up on the wall? Female Clerk: He’s not here right now. Joey: Oh, you’re kidding me! Joey: All-all right, well make sure you tell him that Joey Tribbiani stopped by to drop off all of these clothes.
+Énoncé: Joey: Okay?",0
+17,27,Ross,anger,Like me tiny doctor!’,"Contexte: Phoebe: Does Monica still turn on the lights in her bedroom? Rachel: Um. yeah. Phoebe: I am Rachel: All right, look, here’s the bottom line Ross, this is fixable, if we act fast, okay. Rachel: So, I’ll invite him to brunch tomorrow and you can make nice. Ross: Look, honey, I have tried to make nice, it doesn’t work. Rachel: Okay, look, Ross, I realise that my Father is difficult, but that’s why you have got to be the bigger man here. Ross: Look sweetie, I could be the bigger man, I could be the biggest man, I could be a big, huge, giant man, and it still wouldn’t make any difference, except that I could pick your Father up and say ‘Like me!
+Énoncé: Ross: Like me tiny doctor!’",3
+149,0,Chandler,sadness,Ohhh. Don’t go.,"Contexte: aucun
+Énoncé: Chandler: Ohhh. Don’t go.",4
+156,6,Doug,anger,"What’s going on Bing? Does uh, your wife have a problem with me or something?","Contexte: Doug: Bing! We’re all set for tonight, 8 o’clock. Chandler: Oh uh, as it turns out, we can’t do it. Monica has to work. Doug: Oh, my ex-wife didn’t work, unless you call turning into her mother work. Fine. Tomorrow night then. Chandler: Oh uh well tomorrow’s no good for her either. Doug: Oh? Why not? Chandler: It’s the semi-finals…of her…botchy ball tournament.
+Énoncé: Doug: What’s going on Bing? Does uh, your wife have a problem with me or something?",3
+262,0,Pete,neutral,Hi!,"Contexte: aucun
+Énoncé: Pete: Hi!",0
+72,8,Rachel,anger,It’s only fair!,"Contexte: Nurse: This room’s available. Rachel: Okay! Rachel: Okay wait! Rachel: You listen to me! Rachel: You listen to me! Rachel: Since I have been waiting four women, that’s four, one higher than the number of centimeters that I am dilated, have come and gone with their babies! Rachel: I’m next! Rachel: It’s my turn!
+Énoncé: Rachel: It’s only fair!",3
+139,2,Jill,neutral,Me too.,"Contexte: Jill: It’s yours! Rachel: Yeah well, I’m-I’m a slut.
+Énoncé: Jill: Me too.",0
+254,3,Ross,surprise,What are you doing? We're going to a hospital.,"Contexte: Ross: Monica, let's go. Come on now people, woman in labor. Chandler: Hey Ross, look what I've got going here. Ross: Yeah, save it for the cab, okay.
+Énoncé: Ross: What are you doing? We're going to a hospital.",2
+268,8,Doctor Connelly,neutral,"Above all, even though your chances of conceiving through natural means aren't great, you never know!","Contexte: Chandler: Wow! Fortunately she has a Monica: Oh, I so can't believe this! My uterus is an inhospitable environment? I was trying so hard to be a good hostess! Chandler: Oh, I can't believe my sperm have low motility because, let me tell you, when I was growing up they sure seem to be in a hurry to get places! Doctor Connelly: Hi there. Chandler: Hi. Monica: Hi. Doctor Connelly: I'm sorry there wasn't better news from your test last week but I wanted to talk to you about your options. Monica: Ok.
+Énoncé: Doctor Connelly: Above all, even though your chances of conceiving through natural means aren't great, you never know!",0
+153,0,Ross,neutral,Where there is no fear of commitment.,"Contexte: aucun
+Énoncé: Ross: Where there is no fear of commitment.",0
+182,9,Phoebe,surprise,It's nine o'clock in the morning!,"Contexte: Phoebe: Now, that's trash. Young lady, you can't…  Hey! Stop that young lady, she donated trash! Phoebe: Hey!! Phoebe: The charity's on fire! Phoebe: Help! Phoebe: Oh good! Phoebe: Thank you, I need that. Phoebe: Whoa! Phoebe: What is that?!
+Énoncé: Phoebe: It's nine o'clock in the morning!",2
+231,9,Joey,fear,"Okay, good, good, good, ‘cause, good, ‘cause I was kinda having second thoughts too.","Contexte: Chandler: See, yes. Chandler: That’s Yasmine Bleeth, she’s a completely different kind of chick. Chandler: I love you both. Chandler: But in very different ways. Joey: Hey! Chandler: Hey! Chandler: I did! But the store wouldn’t take her back! So then I took her to the shelter, and you know what I found out? Chandler: If they can’t find a home for her, they kill her! And I’m not gonna let that happen to little Yasmine!
+Énoncé: Joey: Okay, good, good, good, ‘cause, good, ‘cause I was kinda having second thoughts too.",6
+7,6,Monica,surprise,What’s fish hooking?,"Contexte: Monica: Yeah, but without the costumes. Phoebe: Oh. Joey: And it’s not fake, it’s totally brutal. Chandler: Yeah, it’s two guys in a ring, and the rules are: “They’re Monica: So you can like, bite, and pull people’s hair and stuff? Ross: Yeah, anything goes, except ah, eye gouging and fish hooking.
+Énoncé: Monica: What’s fish hooking?",2
+173,14,Monica,sadness,You went through all this time and effort to make this tape for me!,"Contexte: Monica: Okay! Monica: I didn’t make it! Monica: I’m sorry! Monica: I totally forgot about tonight and the fact that we’re supposed to Chandler: Oh, it’s okay. I don’t Monica: No-no, it’s not okay! Monica: It’s not! Monica: I mean you were just… You’re so incredible!
+Énoncé: Monica: You went through all this time and effort to make this tape for me!",4
+245,0,Rachel,neutral,Hey!,"Contexte: aucun
+Énoncé: Rachel: Hey!",0
+163,0,Ross,sadness,Y’know I don’t understand why they didn’t cry. It was a beautiful speech.,"Contexte: aucun
+Énoncé: Ross: Y’know I don’t understand why they didn’t cry. It was a beautiful speech.",4
+70,11,Joey,anger,"You know, this isn't fair.","Contexte: Molly: No, where did you study acting? Joey: Molly ... people don't study acting ... Ross: Molly, ah, do you mind giving us just a minute? Molly: Sure, I'll go check on Emma. Ross: Thanx. Joey: Will the stable boy never get the princess?? Ross: What do you think you're gonna do, have sex with her right here    on my couch? Joey: No ... the leather sticks to my ass.
+Énoncé: Joey: You know, this isn't fair.",3
+147,1,Monica,surprise,"Where are you guys going? Come on, one more game!","Contexte: Chandler: Shut-out!!
+Énoncé: Monica: Where are you guys going? Come on, one more game!",2
+275,3,Monica,neutral,All right. We're gonna go.  It's not for another six hours. We're gonna go then.,"Contexte: Ross: Fine. Joey: Fine. Rachel: Fine.
+Énoncé: Monica: All right. We're gonna go.  It's not for another six hours. We're gonna go then.",0
+268,5,Monica,neutral,Hi.,"Contexte: Chandler: Wow! Fortunately she has a Monica: Oh, I so can't believe this! My uterus is an inhospitable environment? I was trying so hard to be a good hostess! Chandler: Oh, I can't believe my sperm have low motility because, let me tell you, when I was growing up they sure seem to be in a hurry to get places! Doctor Connelly: Hi there. Chandler: Hi.
+Énoncé: Monica: Hi.",0
+269,3,All,joy,Yeah! C'mon!,"Contexte: Ross: Well, y'know, monogamy can be a, uh, tricky concept. I mean, anthropologically speaking- Ross: Fine. Fine, alright, now you'll never know. Monica: We're kidding. C'mon, tell us!
+Énoncé: All: Yeah! C'mon!",1
+259,3,Ross,joy,"Remember, evolution?","Contexte: Ross: Are you kidding? Ross: Okay, look. Ross: I-I studied evolution.
+Énoncé: Ross: Remember, evolution?",1
+5,6,Marjorie,neutral,I talk in my sleep.,"Contexte: Chandler: You’re coming on to the entire room!  I’m Chandler. Chandler: Hi. Marjorie: Hi. Chandler: You mind if I Marjorie: No, please. Chandler: So uh, what are you in for?
+Énoncé: Marjorie: I talk in my sleep.",0
+4,3,Monica,surprise,Oh my God!,"Contexte: Phoebe: Ohh! Monica: What? Phoebe: It kicked! I think the baby kicked!
+Énoncé: Monica: Oh my God!",2
+105,2,Phoebe Sr,anger,Then don't break in!!,"Contexte: Phoebe: Ow! My ass. Okay. Okay.  Oh, shhh! Phoebe: No! No!! It’s me! It’s me! I-I didn’t want to make any noise!
+Énoncé: Phoebe Sr: Then don't break in!!",3
+198,1,Ross,joy,"Ah...ooh! Well, looks like, uh, we kicked your butts.","Contexte: Phoebe: I think she took it pretty well. You know Paolo's over there right now, so...
+Énoncé: Ross: Ah...ooh! Well, looks like, uh, we kicked your butts.",1
+203,7,Rachel,neutral,I mean you definitely should do that.,"Contexte: Bonnie: I think I brought back half of the beach in my hair. It was so much easier when I used to shave my head. Rachel: Y'know, I gotta tell ya, I just Bonnie: Really?! Rachel: Ohh! Bonnie: Because I think about shaving it all off again sometime. Rachel: Really?! Bonnie: Yeah!
+Énoncé: Rachel: I mean you definitely should do that.",0
+98,6,Monica,anger,Power company guys?,"Contexte: Rachel: Wow, this is so cool, you guys. The entire city is blacked out! Monica: Mom says it's all of Manhattan, parts of Brooklyn and Queens, and they have no idea when it's coming back on. Rachel: Wow, you guys, this is big. Monica: Pants and a sweater? Monica: Why, mom? Monica: Who am I gonna meet in a blackout?
+Énoncé: Monica: Power company guys?",3
+233,12,Phoebe,neutral,"Great, all right, okay, and Monica ask me to make the drumming stop.","Contexte: Phoebe: Yes, but I wanted you to want to live with me, but okay, if you're having so much fun over here Rachel: Oh, it's so much more fun with you. Phoebe: We did have fun, didn't we? Rachel: We did! Phoebe: Oh, anyway, they say, if we want, we can see it tonight. Rachel: Oh, I would love to! Phoebe: Yay, okay! Rachel: Good, good, good, good, good.
+Énoncé: Phoebe: Great, all right, okay, and Monica ask me to make the drumming stop.",0
+95,0,Phoebe,surprise,"Oh, I thought this was your party and it turns out it’s a party for Howard. He's just the sweetest little man!","Contexte: aucun
+Énoncé: Phoebe: Oh, I thought this was your party and it turns out it’s a party for Howard. He's just the sweetest little man!",2
+99,6,Joey,neutral,Sure.,"Contexte: Joey: What ‘cha doing? Chandler: Having a swim. Joey: What about the chick? Chandler: Chicks don’t swim. Joey: Are you sure? Chandler: I don’t know. Should we try it?
+Énoncé: Joey: Sure.",0
+175,14,Rachel,anger,Yes I did! And I put a little,"Contexte: Rachel: Okay please tell me that this is just one of your jokes that you do that I don’t get. Tag: Like what? Rachel: Y’know, like the thing when you put the phone in your pants? Rachel: Tag! Rachel: I’m serious! Rachel: This isn’t funny! Rachel: Those contracts absolutely had to go out today! Tag: Rach, I’m sorry, but you didn’t give me any contracts!
+Énoncé: Rachel: Yes I did! And I put a little",3
+154,4,Joey,neutral,"Oh uh, ordinarily I would love too, but I am just swamped right now.","Contexte: Mona: Hey!  Hey! Ross: Hi! Mona: Hi! Look! I got our pictures developed from Rockefeller Center. Ross: Oh great! Hey-hey Joey, do you want to check out pictures of me and Mona ice skating?
+Énoncé: Joey: Oh uh, ordinarily I would love too, but I am just swamped right now.",0
+229,4,Rachel,surprise,"Oh, I probably shouldn’t—so I will!  Oh! Wow! It’s like it’s raining!","Contexte: Rachel: Ohh, I mean it’s just so realistic! Joey: I know.  Yeah, his name is Pat. Rachel: Pat the dog. Oh! Oh! I get it!! Joey: Do you uh, do you—ready for a refill?
+Énoncé: Rachel: Oh, I probably shouldn’t—so I will!  Oh! Wow! It’s like it’s raining!",2
+183,1,Joey,neutral,"Uh yeah, where-where’s the guy who decides who’s pictures go up on the wall?","Contexte: Female Clerk: Can I help you?
+Énoncé: Joey: Uh yeah, where-where’s the guy who decides who’s pictures go up on the wall?",0
+226,5,Rachel,surprise,So what are you saying.  I should run him under hot water and bang his head against a table?,"Contexte: Phoebe: So how are things going with Paul? Rachel: Good. Rachel: Although y’know, he-he’s a private guy. Rachel: Y’know, I wish I could get him to open up a little bit, share some feelings. Phoebe: That’s easy! You just have to think of him as a-as a jar of pickles that won’t open.
+Énoncé: Rachel: So what are you saying.  I should run him under hot water and bang his head against a table?",2
+229,8,Joey,neutral,"It’s uh, right through there.","Contexte: Rachel: Ohh, I mean it’s just so realistic! Joey: I know.  Yeah, his name is Pat. Rachel: Pat the dog. Oh! Oh! I get it!! Joey: Do you uh, do you—ready for a refill? Rachel: Oh, I probably shouldn’t—so I will!  Oh! Wow! It’s like it’s raining! Joey: Pretty cool, huh? Joey: But if you’re thinking you can put a fish in there and it wouldn’t get sucked up into the mechanism, well you’d be wrong. Rachel: Umm, can I use your bathroom?
+Énoncé: Joey: It’s uh, right through there.",0
+17,25,Rachel,neutral,"Okay, look, Ross, I realise that my Father is difficult, but that’s why you have got to be the bigger man here.","Contexte: Phoebe: Monica kinda trusted me with something and she shouldn’t have! Phoebe: All right, I haven’t lived here in a while, so I have to ask you something. Phoebe: Does Monica still turn on the lights in her bedroom? Rachel: Um. yeah. Phoebe: I am Rachel: All right, look, here’s the bottom line Ross, this is fixable, if we act fast, okay. Rachel: So, I’ll invite him to brunch tomorrow and you can make nice. Ross: Look, honey, I have tried to make nice, it doesn’t work.
+Énoncé: Rachel: Okay, look, Ross, I realise that my Father is difficult, but that’s why you have got to be the bigger man here.",0
+77,3,Monica,anger,"No it’s not! You want it, you’re gonna have to win it!","Contexte: Ross: Okay, where in the hell did you get that?! Monica: When Mom and Dad drove you to the hospital to get your nose fixed, I swam into the lake and fished it out. Ross: That cup is mine!
+Énoncé: Monica: No it’s not! You want it, you’re gonna have to win it!",3
+161,6,Ross,joy,"Oh, thank you.  Hey, hey.  Rachel!!!!","Contexte: Chloe: Do I know why we’re rushing? Ross: Yeah, y'know the ah, the girlfriend I told you about last night? Ross: Well it turns out she ah, she wants to get back together with me. Ross: Oh, I found it! Chloe: That’s so great for you guys! Chloe: Good luck, with your girlfriend.
+Énoncé: Ross: Oh, thank you.  Hey, hey.  Rachel!!!!",1
+34,8,Monica,neutral,"I mean, y’know, I’m just waiting for the perfect guy.","Contexte: Monica: Well, you’re not. Rachel: Oh, it’s so easy for you I mean, you’re not married, you get to have sex with who ever you want! Monica: Yeah I can!  And don’t think I don’t, because I do! I mean all the time, you betcha! Rachel: Monica. You’ve, you’ve done it right? Monica: Of course I have! What do you think, I’m some 30 year old virgin? Rachel: Oh my God! You’re a 30 year old virgin! Monica: Say it louder, I don’t think the guy all the way in the back heard you! Monica: It’s not like, I haven’t any opportunities.
+Énoncé: Monica: I mean, y’know, I’m just waiting for the perfect guy.",0
+144,5,Frannie,surprise,Monica! What,"Contexte: Ross: Yes, yes it is. It’s uh…  Every time on the lips! Why?! Why on lips?! Monica: Here’s Frannie. Hmm, won’t she be happy to see me? Ross: Now wait a minute, you be nice! All right? I didn’t bring you here so you can ambush her. Monica: Frannie was the one who found your Ross: That bitch!
+Énoncé: Frannie: Monica! What",2
+25,10,Rachel,anger,"Now that you’re on you’re own, you’re free to look as stupid as you like.","Contexte: Monica: Oh God, I’m so sorry. Rachel: I know. Rachel: Ow!! Monica: Oh God! Ross: Hey, you guys! Guess what? Rachel: Got a job on a river boat? Ross: Y'know what I didn’t wear this suit for a year because you hated it. Well, guess what? You’re not my girlfriend anymore so... Rachel: Oh I see, so this suit is making a point.
+Énoncé: Rachel: Now that you’re on you’re own, you’re free to look as stupid as you like.",3
+9,4,Rachel,surprise,My God!,"Contexte: Phoebe: Coming through!  Oh! Coming through!  Oh! Hello! Hi!  No! Right! Coming through! Monica: Oh well, it’s not so bad. Fireman #1: Yeah, most of the damage is pretty mostly contained in the bedrooms. Phoebe: Oh!
+Énoncé: Rachel: My God!",2
+116,2,Lydia,anger,"Hey, Knick fan, am I interested in your views on fatherhood? Uh, no.","Contexte: Lydia: She's not much of a phone person. Joey: Yeah, so, uh, so, uh, what's the deal with this father guy, I mean, if someone was havin' my baby somewhere, I'd wanna know about it, you know?
+Énoncé: Lydia: Hey, Knick fan, am I interested in your views on fatherhood? Uh, no.",3
+96,6,Monica,anger,He's in the bathroom. I don't think you wanna go in there!,"Contexte: Joey: Here. I need to borrow some moisturizer. Monica: For what? Joey: Whaddya think? Today's the big day! Monica: Oh my God. Okay, go into the bathroom, use whatever you want, just don't ever tell me what you did in there. Joey: Thank you! Chandler: Where's Joey? His mom's on the phone.
+Énoncé: Monica: He's in the bathroom. I don't think you wanna go in there!",3
+205,5,Rachel,disgust,"Oh, that is so sick.","Contexte: Chandler: I can't believe you would actually say that. I would much rather be Mr.Peanut than Mr.Salty. Joey: No way! Mr.Salty is a sailor, all right, he's got to be, like, thetoughest snack there is. Ross: I don't know, you don't wanna mess with corn nuts. They're craaazy. Monica: Oh my God. You guys! You gotta come see this! There's some creep out there with a telescope! Ross: I can't believe it! He's looking right at us!
+Énoncé: Rachel: Oh, that is so sick.",5
+21,3,Phoebe,neutral,"You know what, I just have one more question, um, if you had figured this out sooner and um, I had been around, do you think that I would have been the one who.","Contexte: Phoebe: So, um, have you told your parents? Duncan: No, but it'll be OK, they're pretty cool, my brother's straight so. . . Phoebe: Here you go.
+Énoncé: Phoebe: You know what, I just have one more question, um, if you had figured this out sooner and um, I had been around, do you think that I would have been the one who.",0
+160,7,Monica,sadness,"I mean we-we told Joey, he cried his eyes out!","Contexte: Chandler: And you’re upset because you didn’t make your best friend cry? Monica: I mean, all I’m asking for is just a little emotion! Monica: Is that too much to ask after six years?! Monica: I mean what? Monica: Are-are-are Rachel and I not as close as you guys?! Monica: I mean do we not have as much fun?! Monica: Don’t I deserve a few tears?!!
+Énoncé: Monica: I mean we-we told Joey, he cried his eyes out!",4
+73,7,Phoebe,joy,Whoa!  I kinda liked it.,"Contexte: Joey: Ross-Ross-Ross-Ross! Stay away from that guy , and that guy . And that one—Dude! They’re all huge! Ross: They don’t look any bigger than me! Joey: Well, maybe that’s because you’re closer to you. So you look bigger to you from where you are. Emily: I’m just going to say hi to the lads. All right? Ross: All right. Emily: Okay. Phoebe: Hi.
+Énoncé: Phoebe: Whoa!  I kinda liked it.",1
+258,5,Joey,neutral,Which I'm not.,"Contexte: Chandler: How about Joey... Pepponi? Joey: No, still too ethnic. My agent thinks I should have a name that's more neutral. Chandler: Joey... Switzerland? Joey: Plus, y'know, I think it should be Joe. Joey: Y'know, Joey makes me sound like I'm, I dunno, this big.
+Énoncé: Joey: Which I'm not.",0
+166,4,Chandler,sadness,Go and tell Rachel right now before Ross finds out.,"Contexte: Chandler: You still haven’t told Rachel you weren’t really  proposing? Joey: No! She had the ring on, she seemed so excited, and then she  took her breast out. Chandler: Joey, you have to tell her what’s going on! And what did it  look like?! Joey: I didn’t look at it. Stupid baby’s head was blocking most of  it.
+Énoncé: Chandler: Go and tell Rachel right now before Ross finds out.",4
+9,7,Monica,anger,Joey! He’s working!  You would look,"Contexte: Phoebe: Coming through!  Oh! Coming through!  Oh! Hello! Hi!  No! Right! Coming through! Monica: Oh well, it’s not so bad. Fireman #1: Yeah, most of the damage is pretty mostly contained in the bedrooms. Phoebe: Oh! Rachel: My God! Joey: Hey buddy, do you think I can borrow your uniform this Thursday? Fireman #1: Excuse me?
+Énoncé: Monica: Joey! He’s working!  You would look",3
+238,2,Mrs. Geller,neutral,"Sweetie, you think you can get in there?","Contexte: Ross: I thought it was gonna be a closed casket. Mrs. Geller: Well, that doesn't mean she can't look nice!
+Énoncé: Mrs. Geller: Sweetie, you think you can get in there?",0
+208,6,Joey,neutral,"Rach come on, what?","Contexte: Joey: Hey. Joey: I just saw a woman breast feeding both of her twins at the same time. it is like a freak show up here. Joey: What’s the matter? Rachel: Nothing. Joey: What is it? Hey! Rachel: Really it’s nothing. I’m just
+Énoncé: Joey: Rach come on, what?",0
+46,6,Leslie,neutral,"Though late one night, not much light, I....","Contexte: Leslie: My best shoes, so good to me. Leslie: I wear them everyday. Leslie: Down at the heel, holes in the toes. Leslie: Don’t care what people say. Leslie: My feet’s best friends, pals to the end. Leslie: With them I’m one hot chicky.
+Énoncé: Leslie: Though late one night, not much light, I....",0
+167,11,Phoebe,neutral,"I think that uh, yours is a question with many answers.","Contexte: Rachel: Umm, well I would have to say that it's a, it's tragic love story. The Teacher: Well, that's sort of a given, but yes. Anyone else? Rachel: Oh-oh-oh, symbolism! And uh, the-the uh, wildness of the mores, which The Teacher: Excellent! What Rachel has shrewdly observed here Phoebe: You completely stole my answer! Rachel: Well, honey that was pretty obvious. Phoebe: Well how would you know?! You didn't even read it! The Teacher: What do you think? You in the blue shirt.
+Énoncé: Phoebe: I think that uh, yours is a question with many answers.",0
+133,9,Ross,neutral,I know.,"Contexte: Rachel and Bonnie: Hi! Bonnie: Rachel was just helping me out. My head got all sunburned. Ross: Awww. Bonnie: Thanks a million. Rachel: Oh, you’re welcome a million. Bonnie: Okay, I’ll see you in our room. Ross: Yeah. Rachel: Oh my God.
+Énoncé: Ross: I know.",0
+55,2,Phoebe,joy,Uh-huh! Why do you think it takes me so long to answer the door?,"Contexte: Rachel: Phoebe just because I'm alone doesn’t mean I wanna walk around naked. Rachel: I mean, you live alone, you don't walk around naked.
+Énoncé: Phoebe: Uh-huh! Why do you think it takes me so long to answer the door?",1
+90,2,Rachel,surprise,Good day for married people huh?,"Contexte: Rachel: Well, you might want to tell him it sounds like his wife is  gay. Ross: She is not…  She’s gay. Oh my God. She is
+Énoncé: Rachel: Good day for married people huh?",2
+53,9,Monica,joy,"Unless, we give her all gifts she can use after she’s done being pregnant.","Contexte: Rachel: Little village people. Monica: Okay, look at this one. This is my favourite. Rachel: Oh, that is so sweet! Monica: I know! Phoebe is gonna love dressing them in these! Rachel: Huh. Except, Phoebe’s not gonna be the one that gets to dress them. Monica: Because she’s not gonna get to keep the babies. Rachel: Oh my God! We are throwing the most depressing baby shower ever! Monica: Wait a minute!
+Énoncé: Monica: Unless, we give her all gifts she can use after she’s done being pregnant.",1
+234,14,Chandler,joy,"Ohh, that’s a good one.","Contexte: Tommy: What are you just some big, dumb, stupid, doofy idiot, with a doofy idiot hairdo, huh?! Tommy: Huh? Rachel: What’s your favourite thing about summertime? Monica: Umm, going to the beach. When it stays light real late. Rachel: Yeah Tommy: Hey! Rachel: Tommyyyy! Say, what’s your favourite thing about summer? Tommy: Ooh, I don’t know. Probably the smell of freshly cut grass.
+Énoncé: Chandler: Ohh, that’s a good one.",1
+264,1,Chandler,anger,Hang on buddy!,"Contexte: Joey: Aww man! I can’t believe I locked myself out again!
+Énoncé: Chandler: Hang on buddy!",3
+32,12,Phoebe,joy,"Yeah, no, it was great.","Contexte: Phoebe: Well, so, umm, anyway umm, I’ve been, I’ve been looking for my Father, and umm, have you heard from him, or seen him? Phoebe Sr: Oh no, I-I’m sorry, I guess we lost track of everybody after high school. Phoebe: Oh, okay. Well, so tell me everything about my parents. Everything. Phoebe Sr: Ohh, well. Y'know we were always together, in fact the had a nickname for the three of us. Phoebe: Oh, what? What was it? Phoebe Sr: The three losers. Phoebe Sr: Oh, poor Lily. Phoebe Sr: Ohh, y'know I-I heard about what happened, that must have been just terrible for you, losing your mother that way.
+Énoncé: Phoebe: Yeah, no, it was great.",1
+162,5,Mike,anger,DO YOU?,"Contexte: Monica: Ooh! I'm sorry! I think, I THINK, that may have missed the table! Mike: Do Monica: Ah, Mike: Do Monica: Ah,
+Énoncé: Mike: DO YOU?",3
+117,2,The Instructor,neutral,Thanks.,"Contexte: The Instructor: Okay ladies, that ends today’s class, and let’s remember, let’s be safe out there. Ross: It’s a great class.
+Énoncé: The Instructor: Thanks.",0
+156,9,Chandler,sadness,Because uh…we-we…we split up. Monica and I split up. Hold me.,"Contexte: Chandler: Oh uh, as it turns out, we can’t do it. Monica has to work. Doug: Oh, my ex-wife didn’t work, unless you call turning into her mother work. Fine. Tomorrow night then. Chandler: Oh uh well tomorrow’s no good for her either. Doug: Oh? Why not? Chandler: It’s the semi-finals…of her…botchy ball tournament. Doug: What’s going on Bing? Does uh, your wife have a problem with me or something? Chandler: Well now-now you’re just talking crazy. Doug: So why can’t the three of us go out together?
+Énoncé: Chandler: Because uh…we-we…we split up. Monica and I split up. Hold me.",4
+64,3,Ross,anger,"Oh, what are you going to do, follow me down there?","Contexte: Chandler: So, you stole my joke, and you stole my money. Ross: Well, I was going to stick it in the ATM, but now I think I’ll show the sexy teller that I am a published writer. Chandler: Well, she is going to know that you stole the joke.
+Énoncé: Ross: Oh, what are you going to do, follow me down there?",3
+156,0,Doug,joy,"Bing! We’re all set for tonight, 8 o’clock.","Contexte: aucun
+Énoncé: Doug: Bing! We’re all set for tonight, 8 o’clock.",1
+226,4,Phoebe,neutral,That’s easy! You just have to think of him as a-as a jar of pickles that won’t open.,"Contexte: Phoebe: So how are things going with Paul? Rachel: Good. Rachel: Although y’know, he-he’s a private guy. Rachel: Y’know, I wish I could get him to open up a little bit, share some feelings.
+Énoncé: Phoebe: That’s easy! You just have to think of him as a-as a jar of pickles that won’t open.",0
+254,16,Chandler,neutral,"Here we go, here we go.","Contexte: Joey: For the ride. Chandler: Yeah, like in a cab... Ross: Save it. Chandler: Okay, hating this. Ross: Monica, come on now. Let's go, baby coming. Monica: I can't belive it, I'm gonna be an aunt. I'm gonna have like a nephew. Ross: That's nice. Get out Let's go, come on. Joey: All right, I'm going. I'm going.
+Énoncé: Chandler: Here we go, here we go.",0
+92,2,Monica,neutral,I'll just tell Rachel I'm gonna be doing laundry for a couple of hours.,"Contexte: Monica: I can't wait to be with you! Monica: I'll sneak over as soon as Ross picks up Ben.
+Énoncé: Monica: I'll just tell Rachel I'm gonna be doing laundry for a couple of hours.",0
+203,5,Rachel,surprise,Really?!,"Contexte: Bonnie: I think I brought back half of the beach in my hair. It was so much easier when I used to shave my head. Rachel: Y'know, I gotta tell ya, I just Bonnie: Really?! Rachel: Ohh! Bonnie: Because I think about shaving it all off again sometime.
+Énoncé: Rachel: Really?!",2
+111,6,Mrs. Bing,sadness,Really stupid.,"Contexte: Mrs. Bing: Car's waiting downstairs, I just wanted to drop off these copies of my book for your friends. Anything you want from Lisbon? Chandler: No, just knowing you're gonna be there is enough. Mrs. Bing: Alright, well, be good, I love you. Chandler: You kissed my best Ross! ...Or something to that effect. Mrs. Bing: O-kay. Look, it, it was stupid. Chandler: Really stupid.
+Énoncé: Mrs. Bing: Really stupid.",4
+188,4,Joey,neutral,-Peaches?,"Contexte: Joey: What? Ross: Peach pit. Chandler: Yes, Bunny? Ross: Peach pit. That night we, uh- we had-
+Énoncé: Joey: -Peaches?",0
+127,0,Rachel,anger,What the hell was that?!,"Contexte: aucun
+Énoncé: Rachel: What the hell was that?!",3
+22,21,Chandler,neutral,Okay.,"Contexte: Monica: No. Monica: No, it was a fight. Monica: You deal with it and move on! Monica: It's nothing to freak out about. Chandler: Really? Okay. Great! Monica: Ohh, welcome to an adult relationship! Chandler: We're in a relationship? Monica: I'm afraid so.
+Énoncé: Chandler: Okay.",0
+17,22,Rachel,neutral,"All right, look, here’s the bottom line Ross, this is fixable, if we act fast, okay.","Contexte: Ross: Yeah, I’m gonna go to a doctor who went to school in a mini-mall. Ross: Hey Pheebs, what are you doing? Phoebe: I’m, I’m freaking out! Phoebe: Monica kinda trusted me with something and she shouldn’t have! Phoebe: All right, I haven’t lived here in a while, so I have to ask you something. Phoebe: Does Monica still turn on the lights in her bedroom? Rachel: Um. yeah. Phoebe: I am
+Énoncé: Rachel: All right, look, here’s the bottom line Ross, this is fixable, if we act fast, okay.",0
+222,13,Rachel,surprise,"Wow, I really get crabby when I cook.","Contexte: Rachel: I got my hair coloured! Rachel: I got new sheets! Rachel: I’m making him a Rachel: What am I making him by the way? Monica: Well, you’re making him a frieze salad with goat cheese and pine nuts, wild nuts, wild rice, roast asparagus, and salmon au croup. Rachel: I thought I was making him filet mignon? Monica: Yeah, you were, but you decided to make salmon because you had some left over at the restaurant. Monica: And then you realised if you  bitched about it, then you  would stop cooking, and you  would have to make your famous baked potato and Diet Coke.
+Énoncé: Rachel: Wow, I really get crabby when I cook.",2
+138,0,Chandler,neutral,"Okay, is this lamp in the same place?","Contexte: aucun
+Énoncé: Chandler: Okay, is this lamp in the same place?",0
+170,1,Phoebe,surprise,"Ohh, let me see it! Let me see your hand!","Contexte: Joey: Oh my God, you’re back!
+Énoncé: Phoebe: Ohh, let me see it! Let me see your hand!",2
+156,7,Chandler,joy,Well now-now you’re just talking crazy.,"Contexte: Doug: Bing! We’re all set for tonight, 8 o’clock. Chandler: Oh uh, as it turns out, we can’t do it. Monica has to work. Doug: Oh, my ex-wife didn’t work, unless you call turning into her mother work. Fine. Tomorrow night then. Chandler: Oh uh well tomorrow’s no good for her either. Doug: Oh? Why not? Chandler: It’s the semi-finals…of her…botchy ball tournament. Doug: What’s going on Bing? Does uh, your wife have a problem with me or something?
+Énoncé: Chandler: Well now-now you’re just talking crazy.",1
+118,1,Dana,sadness,"Oh, I wish there was something I can do to make you feel better.","Contexte: Dana: I’m sorry Chandler, y’know you are such a sweet guy and I, I don’t want to hurt you.
+Énoncé: Dana: Oh, I wish there was something I can do to make you feel better.",4
+252,15,Joey,neutral,But that doesn’t mean you have to talk about it!,"Contexte: Joey: No? Chandler: Look, Ross, you have what you want, you’re back with Rachel. Chandler: If you bring this up now you’re gonna wreck the best thing that even happened to you. Ross: Yeah, I know. Ross: I mean, no, you’re right. Ross: Yeah I guess I’ll let it go. Ross: But you-you understand how-how hard it is to forget about this. Joey: Sure, it’s hard to forget!
+Énoncé: Joey: But that doesn’t mean you have to talk about it!",0
+80,8,Joey,neutral,"All right, all right, all right.","Contexte: Rachel: What?! You got us evicted!! Monica: I told you not to go down there! Joey: Well he made Rachel cry! Monica: Rachel always cries! Rachel: That’s not true! Monica: Now Joey, you go down there and you suck up to him. I mean you suck like you’ve never sucked before! Joey: All right! I’ll try! But if I can’t, you can stay with Chandler and I until you get settled. Rachel: Go!!
+Énoncé: Joey: All right, all right, all right.",0
+112,17,Phoebe,neutral,A little.   Now you’re talking.,"Contexte: Phoebe: Yeah, we both can. And we both will. Phoebe: Oh, you didn’t have to come in with me. Monica: Are you kidding? This is where they get out stains! Okay? This is like Guy: Oh, excuse me! I think you dropped s… Wow! Phoebe: What? Guy: I’m sorry, it’s just that you’re so incredibly beautiful. Phoebe: Oh yeah well, I’m sorry about that too, but what are you going to do? Guy: I hope you don’t think I’m crazy but I feel like I was meant to pick this up, do you believe in that kind of thing?
+Énoncé: Phoebe: A little.   Now you’re talking.",0
+167,10,The Teacher,neutral,What do you think? You in the blue shirt.,"Contexte: The Teacher: How would you characterize the theme of this book, uh let's see here , Rachel Green? Rachel: Umm, well I would have to say that it's a, it's tragic love story. The Teacher: Well, that's sort of a given, but yes. Anyone else? Rachel: Oh-oh-oh, symbolism! And uh, the-the uh, wildness of the mores, which The Teacher: Excellent! What Rachel has shrewdly observed here Phoebe: You completely stole my answer! Rachel: Well, honey that was pretty obvious. Phoebe: Well how would you know?! You didn't even read it!
+Énoncé: The Teacher: What do you think? You in the blue shirt.",0
+102,3,Phoebe,neutral,"I don’t know, I hardly ever say that about people.","Contexte: Rachel: You said she was bald. Phoebe: Yeah, she was bald, she’s not now. Rachel: How could you not tell me that she has hair?
+Énoncé: Phoebe: I don’t know, I hardly ever say that about people.",0
+172,2,Paul,neutral,"Good. Good. Not that we don’t want you to stay, obviously you’re welcome—How much more homework do you have?","Contexte: Paul: So Lizzie, are-are-are you planning on staying the night? Elizabeth: Oh no-no believe me, I’m leaving as soon as possible!
+Énoncé: Paul: Good. Good. Not that we don’t want you to stay, obviously you’re welcome—How much more homework do you have?",0
+244,11,Chandler,neutral,Two.,"Contexte: Ross: Hey. Chandler: I’m never gonna find a roommate, ever. Phoebe: Why, nobody good? Chandler: Well let’s see, there was the guy with the ferrets, that’s plural. Chandler: The spitter. Chandler: Oh-ho, and yes, the guy that enjoyed my name so much he felt the need to make a little noise every time he said it. Chandler: Nice to meet you, Chandler Bing Ross: So how many more do you have tomorrow?
+Énoncé: Chandler: Two.",0
+230,1,Monica,neutral,"Please, just a little bit off the back.","Contexte: Joey: You know, I think I was sixteen.
+Énoncé: Monica: Please, just a little bit off the back.",0
+39,5,Mrs. Geller,neutral,"Well, he better not come by here. He can’t see the bride in the wedding dress.","Contexte: Ross: Hi!  Hi!  Hi. Has umm, anyone seen Chandler? Mr. Geller: I thought he was with you. Ross: He-he was with me umm, we’re playing a little game, y’know? Hide and seek. Mr. Geller: You can’t ask us son, that’s cheating. Ross: You’re right, thanks for keeping me honest dad.
+Énoncé: Mrs. Geller: Well, he better not come by here. He can’t see the bride in the wedding dress.",0
+151,3,Phoebe,neutral,"Um, can you roll your tongue?","Contexte: Phoebe: Oh, ew! Frank: What? Phoebe: Yeah I know what I wanted to ask you.
+Énoncé: Phoebe: Um, can you roll your tongue?",0
+163,1,Monica,disgust,"Oh, come on.","Contexte: Ross: Y’know I don’t understand why they didn’t cry. It was a beautiful speech.
+Énoncé: Monica: Oh, come on.",5
+183,0,Female Clerk,neutral,Can I help you?,"Contexte: aucun
+Énoncé: Female Clerk: Can I help you?",0
+214,2,Joey,neutral,"You just ahh, you just need more practice.","Contexte: Mr. Treeger: : I’m sure as hell a dancer, it’s no use Marge will never go for me. Joey: Come on Treeger, don’t say that.
+Énoncé: Joey: You just ahh, you just need more practice.",0
+184,12,Phoebe,neutral,Yes.,"Contexte: Phoebe: What are you looking at?! Phoebe: I mean hi. Monica: Oh my—This is so embarrassing. Oh my God, I’m never gonna get massaged again! Phoebe: No, you can’t let this stop you from getting massages! Phoebe: No look, I have, I have lots of clients that make the same noises you do! Monica: Really?! Phoebe: Well not clients, lovers. But let’s just y’know, try it again. Come back and-and we’ll work through it. Monica: Are you sure?
+Énoncé: Phoebe: Yes.",0
+26,0,Joey,joy,Hey I got one! I got one!,"Contexte: aucun
+Énoncé: Joey: Hey I got one! I got one!",1
+279,3,Rachel,anger,You stole them from me!!,"Contexte: Monica: Gimme them! Rachel: No! They are mine! Monica: You stole them from me!
+Énoncé: Rachel: You stole them from me!!",3
+32,10,Phoebe Sr,sadness,"Oh, poor Lily.","Contexte: Phoebe: No-no, sorry. Cookies are good, thanks. Phoebe Sr: Oh. Phoebe: Well, so, umm, anyway umm, I’ve been, I’ve been looking for my Father, and umm, have you heard from him, or seen him? Phoebe Sr: Oh no, I-I’m sorry, I guess we lost track of everybody after high school. Phoebe: Oh, okay. Well, so tell me everything about my parents. Everything. Phoebe Sr: Ohh, well. Y'know we were always together, in fact the had a nickname for the three of us. Phoebe: Oh, what? What was it? Phoebe Sr: The three losers.
+Énoncé: Phoebe Sr: Oh, poor Lily.",4
+72,3,Rachel,anger,You listen to me!,"Contexte: Nurse: This room’s available. Rachel: Okay! Rachel: Okay wait!
+Énoncé: Rachel: You listen to me!",3
+100,4,Phoebe,neutral,"Okay, after I get rid of this dirty diaper Leslie, I’ll set you up with a clean one.","Contexte: Phoebe: Me taking care of you is no problem, huh? Phoebe: You guys feel safe. Phoebe: Right? Phoebe: Okay, I’m gonna take that spit bubble as, ""Yeah, I do!""
+Énoncé: Phoebe: Okay, after I get rid of this dirty diaper Leslie, I’ll set you up with a clean one.",0
+161,5,Chloe,neutral,"Good luck, with your girlfriend.","Contexte: Chloe: Do I know why we’re rushing? Ross: Yeah, y'know the ah, the girlfriend I told you about last night? Ross: Well it turns out she ah, she wants to get back together with me. Ross: Oh, I found it! Chloe: That’s so great for you guys!
+Énoncé: Chloe: Good luck, with your girlfriend.",0
+52,5,Joey,neutral,But Rachel has an apartment.,"Contexte: Ross: Okay I-I just have to stop by my place first. Joey: To tape the game? You do this every time Ross, you’re Ross: No-no, I-I have to see if this apartment became available. Joey: Oh, you’re switching apartments? Ross: It’s not for me, it’s for Rachel.
+Énoncé: Joey: But Rachel has an apartment.",0
+5,5,Chandler,neutral,"So uh, what are you in for?","Contexte: Chandler: You’re coming on to the entire room!  I’m Chandler. Chandler: Hi. Marjorie: Hi. Chandler: You mind if I Marjorie: No, please.
+Énoncé: Chandler: So uh, what are you in for?",0
+251,3,Monica,surprise,Relieved?,"Contexte: Alan: Wow. Monica: I'm, I'm really sorry. Alan: Yeah, I'm sorry too. But, I gotta tell you, I am a little relieved.
+Énoncé: Monica: Relieved?",2
+266,6,Ross,neutral,This is just about tonight.,"Contexte: Ross: May I come in? Rachel: Uh, yeah, if you want too. Ross: Do Rachel: Yeah, sure? Ross: So do I. Ross: Okay Rach, before anything happens  I just want to lay down a couple of ground rules.
+Énoncé: Ross: This is just about tonight.",0
+46,2,Leslie,joy,"Down at the heel, holes in the toes.","Contexte: Leslie: My best shoes, so good to me. Leslie: I wear them everyday.
+Énoncé: Leslie: Down at the heel, holes in the toes.",1
+263,2,Joey,neutral,Where've you been?,"Contexte: Ross: Hi. Joey: Hey.
+Énoncé: Joey: Where've you been?",0
+96,4,Joey,joy,Thank you!,"Contexte: Joey: Here. I need to borrow some moisturizer. Monica: For what? Joey: Whaddya think? Today's the big day! Monica: Oh my God. Okay, go into the bathroom, use whatever you want, just don't ever tell me what you did in there.
+Énoncé: Joey: Thank you!",1
+269,1,Ross,anger,"Fine. Fine, alright, now you'll never know.","Contexte: Ross: Well, y'know, monogamy can be a, uh, tricky concept. I mean, anthropologically speaking-
+Énoncé: Ross: Fine. Fine, alright, now you'll never know.",3
+195,1,Chandler,neutral,"But after I unpacked the boxes I wanted to do something nice for you, so, I-I-I cleaned the apartment.","Contexte: Chandler: Okay look, don't...don't be mad okay?
+Énoncé: Chandler: But after I unpacked the boxes I wanted to do something nice for you, so, I-I-I cleaned the apartment.",0
+241,14,Joey,neutral,"Oh, let me get this.    These are for you.","Contexte: Woman: Hi! Joey: Y’know, you look familiar. Do I know you from somewhere? Woman: I don’t think so. Joey: Oh! Maybe it’s because I’m on television. I’m an actor on Woman: Wow! Joey: Yeah. Woman: Really?! Waitress: $4.50 please.
+Énoncé: Joey: Oh, let me get this.    These are for you.",0
+126,0,Rachel,neutral,It’s so secluded up here.,"Contexte: aucun
+Énoncé: Rachel: It’s so secluded up here.",0
+131,7,Joey,neutral,I don’t see the baby. Where is it?,"Contexte: Rachel: Hi. Joey: Hey! Phoebe: Hey! So how was the doctor? Rachel: Oh, everything went great. Phoebe: Good. Ross: Oh hey, show them the picture of your uterus. Phoebe: Oh.
+Énoncé: Joey: I don’t see the baby. Where is it?",0
+34,14,Rachel,anger,I mean sex does not have to be a big deal!,"Contexte: Monica: Say it louder, I don’t think the guy all the way in the back heard you! Monica: It’s not like, I haven’t any opportunities. Monica: I mean, y’know, I’m just waiting for the perfect guy. Monica: I’m seeing this guy Roger, all right? Monica: He’s not perfect, but umm, I think maybe I should just get it over with. Monica: Y’know, give him my flower. Rachel: Oh my God!! Do it!! Honey, you’ve waited Monica: Y’know what? You are right?!
+Énoncé: Rachel: I mean sex does not have to be a big deal!",3
+238,3,Ross,neutral,I don't see why not.,"Contexte: Ross: I thought it was gonna be a closed casket. Mrs. Geller: Well, that doesn't mean she can't look nice! Mrs. Geller: Sweetie, you think you can get in there?
+Énoncé: Ross: I don't see why not.",0
+208,3,Rachel,neutral,Nothing.,"Contexte: Joey: Hey. Joey: I just saw a woman breast feeding both of her twins at the same time. it is like a freak show up here. Joey: What’s the matter?
+Énoncé: Rachel: Nothing.",0
+156,3,Chandler,neutral,Oh uh well tomorrow’s no good for her either.,"Contexte: Doug: Bing! We’re all set for tonight, 8 o’clock. Chandler: Oh uh, as it turns out, we can’t do it. Monica has to work. Doug: Oh, my ex-wife didn’t work, unless you call turning into her mother work. Fine. Tomorrow night then.
+Énoncé: Chandler: Oh uh well tomorrow’s no good for her either.",0
+168,1,Joey,neutral,"And-and when she comes in hopefully, she won’t recognise you because, well, why would she?","Contexte: Joey: All right, okay, this is great, uh, Chandler, you get behind the desk.
+Énoncé: Joey: And-and when she comes in hopefully, she won’t recognise you because, well, why would she?",0
+180,8,Chandler,anger,"Well, she seems very nice and everything, but that whole thing about her coming all the way down here, just to see if I was okay?","Contexte: Chandler: ...I'm, I'm okay. Chandler: That sounds good. I'll call you- or you call me, whatever... Chandler: Okay. All: Bye. Phoebe: Whoo-hoo! Monica: Yeah, there you go! Ross: Second date! Chandler: ...I dunno.
+Énoncé: Chandler: Well, she seems very nice and everything, but that whole thing about her coming all the way down here, just to see if I was okay?",3
+218,1,Chandler,neutral,I say we go with,"Contexte: Monica: What are we gonna do?
+Énoncé: Chandler: I say we go with",0
+253,12,Chandler,neutral,"Well, I don’t really know what that is, but","Contexte: Mike: Whoa-whoa-whoa-whoa! Is this, hot Rachel, that you took to the Christmas party, Rachel? Chandler: Oh, by the way, that is her full name. Mike: Oh wow! I’m free for her! Drew: Oh, wait a second! I didn’t say I wasn’t free! Mike: Hey, Chandler, why don’t we talk this over at the Ranger game tomorrow? Drew: Hold on, y’know I Chandler: Oh well, that’s uh, a little later than I uh, generally care to stay, but sure! Mike: Maybe, before the game we could enjoy some eight year old some small batch Basel Hadens.
+Énoncé: Chandler: Well, I don’t really know what that is, but",0
+196,3,Ross,sadness,"Well, I don't know what else to do.","Contexte: Ross: Okay, that's it. I cannot make this decision! It is Monica: A Magic Eight ball?! You can't be serious, you can't make this decision with a toy! Phoebe: Ooh, it's not a toy.
+Énoncé: Ross: Well, I don't know what else to do.",4
+253,5,Chandler,neutral,"Oh, by the way, that is her full name.","Contexte: Drew: I didn’t think you were gay. I do now. Chandler: See my friend-my friend, Rachel, she wants to be set up. Drew: Ahh, I just got out of a big relationship, I’m not looking for any thing serious. Chandler: Oh, y’know what, that might be okay even if it was just kind of a fling, that might be all right with Rachel. Mike: Whoa-whoa-whoa-whoa! Is this, hot Rachel, that you took to the Christmas party, Rachel?
+Énoncé: Chandler: Oh, by the way, that is her full name.",0
+208,5,Rachel,sadness,Really it’s nothing. I’m just,"Contexte: Joey: Hey. Joey: I just saw a woman breast feeding both of her twins at the same time. it is like a freak show up here. Joey: What’s the matter? Rachel: Nothing. Joey: What is it? Hey!
+Énoncé: Rachel: Really it’s nothing. I’m just",4
+156,10,Doug,sadness,"Good God Bing I…well I can’t say I’m altogether surprised, I saw the way she looked at you, and there was no love there.","Contexte: Doug: Oh, my ex-wife didn’t work, unless you call turning into her mother work. Fine. Tomorrow night then. Chandler: Oh uh well tomorrow’s no good for her either. Doug: Oh? Why not? Chandler: It’s the semi-finals…of her…botchy ball tournament. Doug: What’s going on Bing? Does uh, your wife have a problem with me or something? Chandler: Well now-now you’re just talking crazy. Doug: So why can’t the three of us go out together? Chandler: Because uh…we-we…we split up. Monica and I split up. Hold me.
+Énoncé: Doug: Good God Bing I…well I can’t say I’m altogether surprised, I saw the way she looked at you, and there was no love there.",4
+64,13,Gunther,neutral,"Okay, but the money’s good, plus you get to stare at Rachel as much as you want.","Contexte: Ross: Well, I’m not going to go now anyway . Chandler: Okay . Gunther: Here you go. Joey: Ah, Gunther, I can’t pay for this right now because I’m not working, so I’ve had to cut down on some luxuries like uh, payin’ for stuff. Gunther: Well, if you want, you can work here. Joey: Uh, I don’t know. Joey: Ya see, it’s just, see I was a regular on a soap opera y’know? Joey: And to go from that to this, I just… Plus, I’d have to wait on all my friends.
+Énoncé: Gunther: Okay, but the money’s good, plus you get to stare at Rachel as much as you want.",0
+58,10,Chandler,sadness,"I mean, I remember a time when","Contexte: Chandler: Let me tell you about this chick I scored with last night! Oh no wait a minute that was you! Monica: Hey, check me out, I’m a slut! Chandler: So you uh, want to do something tonight? Monica: Oh I can’t. Dr. Roger is coming over again. Chandler: Oh. Chandler: Oh right! Chandler: Right! Chandler: Because you’re still seeing him and uh, he’s a good guy.
+Énoncé: Chandler: I mean, I remember a time when",4
+131,4,Phoebe,neutral,Good.,"Contexte: Rachel: Hi. Joey: Hey! Phoebe: Hey! So how was the doctor? Rachel: Oh, everything went great.
+Énoncé: Phoebe: Good.",0
+76,15,Rachel,neutral,"Oh, I found him. He was Paolo's cat.","Contexte: Rachel: He doesn't speak much English. Rachel: Look at that! Ross: So, um... where did Paolo come from? Rachel: Oh... Italy, I think. Ross: No, I mean tonight, in the building. Suddenly. Into our lives. Rachel: Well, the cat... the cat turned out to be Paolo's cat! Ross: That, that is funny... .... and Rachel keeps touching him. Phoebe: Alright. I looked all over the building and I couldn't find the kitty anywhere.
+Énoncé: Rachel: Oh, I found him. He was Paolo's cat.",0
+228,0,Gunther,neutral,Remind me to review with you which pot is decaf and which is regular.,"Contexte: aucun
+Énoncé: Gunther: Remind me to review with you which pot is decaf and which is regular.",0
+178,9,Monica,surprise,What do you mean?,"Contexte: Phoebe: I’m doing okay. I think it’s going well. Do you think they’re having fun? Am I talking to fast? Monica: Nope, sound like me. Pheebs, it’s going great. Look at Chandler with little baby girl Chandler. Chandler: Little baby girl Chandler, where I have heard that before? Chandler: Oh right, Coach Ruben. Chandler: Do you know what Pheebs? Chandler: When you’re done over there, we kinda have a situation over here too. Phoebe: Na-uh, no, we are all responsible for our own babies. Chandler: See that’s where I think that you’re wrong. We’ve been playing these babies man for man. we should really be playing a zone defense.
+Énoncé: Monica: What do you mean?",2
+47,6,Joey,sadness,Yeah but we won’t be able to like get up in the middle of the night and have those long talks about our feelings and the future.,"Contexte: Joey: God, it’s gonna so weird like when I come home and you’re not here. Joey: No more Joey and Chan’s. Joey: No more J and C’s. Joey: ""You wanna go over to Joey and Chandler’s?"" Joey: ""Can’t, its not there."" Chandler: Look, I’m just gonna be across the hall, we can still do all the same stuff.
+Énoncé: Joey: Yeah but we won’t be able to like get up in the middle of the night and have those long talks about our feelings and the future.",4
+96,11,Chandler,neutral,"Hey, listen, I wanna borrow a coupla things, Aurora spent the night, I really wanna make her breakfast.","Contexte: Monica: Oh my God. Okay, go into the bathroom, use whatever you want, just don't ever tell me what you did in there. Joey: Thank you! Chandler: Where's Joey? His mom's on the phone. Monica: He's in the bathroom. I don't think you wanna go in there! Chandler: C'mon, we're roommates!  My eyes!! My eyes!! Monica: I warned you... Rachel: Who is being loud? Chandler: Oh, that would be Monica.
+Énoncé: Chandler: Hey, listen, I wanna borrow a coupla things, Aurora spent the night, I really wanna make her breakfast.",0
+275,2,Rachel,neutral,Fine.,"Contexte: Ross: Fine. Joey: Fine.
+Énoncé: Rachel: Fine.",0
+95,11,Phoebe,surprise,No!,"Contexte: Phoebe: Yeah, uh-huh, a 100 dollars. Ross: Phoebe! I can't believe you gave them money! I thought you agreed it was totally unreasonable that they asked me for that money! Phoebe: Yeah, but they didn't ask me! Phoebe: Y'know? Phoebe: This way I'm just y'know, the exotic, generous stranger. Phoebe: That's always fun to be. Ross: Yeah, but you're making me look bad! Phoebe: No I'm not.
+Énoncé: Phoebe: No!",2
+110,0,Joey,surprise,She really said that?,"Contexte: aucun
+Énoncé: Joey: She really said that?",2
+171,7,Joey,joy,No! Year! Happy No Year!,"Contexte: Ross: No! Monica: Me too! Ross: Hey, when the music starts up again, I was thinking of maybe goind into the robot, y’know? Monica: Ross, I think we should stick to the routine, we don’t wanna look stupid! Director: Alright we’re back! Ten seconds left here we go! Ten! Nine! Eight! Seven! All: Three, Two, One! Director: Cut!
+Énoncé: Joey: No! Year! Happy No Year!",1
+130,4,Emily,neutral,"Yeah, they’re fine.","Contexte: Emily: So what did he decide? Does your Uncle Nathan get an invite or not? Ross: Ohh, God, nobody likes him, and he’s so cheap, he’d never fly to London in a million years. Ross: Yeah, invite him? Ross: Hey, did I do these neat enough?
+Énoncé: Emily: Yeah, they’re fine.",0
+100,17,Phoebe,neutral,Leslie?,"Contexte: Phoebe: ‘Cause let’s face it, we’re at Monica’s. Phoebe: I broke it. Phoebe: All right. Phoebe: Well, that’s just the way that goes. Phoebe: Okay, good. Phoebe: Why are there only two of you? Phoebe: Where is Leslie? Phoebe: Well, you can’t answer.
+Énoncé: Phoebe: Leslie?",0
+268,9,Doctor Connelly,neutral,"So, keep having sex on a regular basis.","Contexte: Monica: Oh, I so can't believe this! My uterus is an inhospitable environment? I was trying so hard to be a good hostess! Chandler: Oh, I can't believe my sperm have low motility because, let me tell you, when I was growing up they sure seem to be in a hurry to get places! Doctor Connelly: Hi there. Chandler: Hi. Monica: Hi. Doctor Connelly: I'm sorry there wasn't better news from your test last week but I wanted to talk to you about your options. Monica: Ok. Doctor Connelly: Above all, even though your chances of conceiving through natural means aren't great, you never know!
+Énoncé: Doctor Connelly: So, keep having sex on a regular basis.",0
+269,0,Ross,neutral,"Well, y'know, monogamy can be a, uh, tricky concept. I mean, anthropologically speaking-","Contexte: aucun
+Énoncé: Ross: Well, y'know, monogamy can be a, uh, tricky concept. I mean, anthropologically speaking-",0
+213,5,Monica,joy,"Sweetie, with you it’s gonna be different. The sex is gonna be great, ‘cause you-you guys are in love.","Contexte: Chandler: No, I’m afraid I won’t be able to make love as well as him. Ross: Yeah, I was going for the metaphor. Chandler: Yes, and I was saying the actual words. Monica: So big deal, so Joey’s had a lot of girlfriends, it doesn’t mean he’s great in bed. Chandler: We share a wall! So either he’s great in bed, or she just likes to agree with him a lot.
+Énoncé: Monica: Sweetie, with you it’s gonna be different. The sex is gonna be great, ‘cause you-you guys are in love.",1
+125,6,Joey,neutral,Hello?,"Contexte: Rachel: Hi! Joey: Hey. Phoebe: Hey—Ooh, how’s Hilda? Is she working out? Rachel: Ohh, my new assistant is working out, yes. Joey: Was she happy you gave her the job? Rachel: Oh, my-my new assistant was very happy that I hired my new assistant.
+Énoncé: Joey: Hello?",0
+45,6,Phoebe,anger,"Oh but Mon, if you touch my guitar again I’ll have to pound on you for a little bit.","Contexte: Monica: Phoebe! Come on! Let’s go!  Come on!  Why aren’t you dressed yet?! Phoebe: I’m sorry, but I just wrote the best dance song for your wedding. Check this out. Monica: No, Phoebe, I’ll tell you what, if you get ready now I’ll let you play it at the wedding. Phoebe: Really?! Phoebe: Oh that’s so exciting! Phoebe: Thanks Mon!
+Énoncé: Phoebe: Oh but Mon, if you touch my guitar again I’ll have to pound on you for a little bit.",3
+46,5,Leslie,joy,With them I’m one hot chicky.,"Contexte: Leslie: My best shoes, so good to me. Leslie: I wear them everyday. Leslie: Down at the heel, holes in the toes. Leslie: Don’t care what people say. Leslie: My feet’s best friends, pals to the end.
+Énoncé: Leslie: With them I’m one hot chicky.",1
+208,2,Joey,neutral,What’s the matter?,"Contexte: Joey: Hey. Joey: I just saw a woman breast feeding both of her twins at the same time. it is like a freak show up here.
+Énoncé: Joey: What’s the matter?",0
+53,0,Monica,surprise,Look what I got! Look what I got! Look what I got!  Can you believe they make these for little people?,"Contexte: aucun
+Énoncé: Monica: Look what I got! Look what I got! Look what I got!  Can you believe they make these for little people?",2
+168,9,Chandler,neutral,"Way to be cool, man.","Contexte: Joey: And-and when she comes in hopefully, she won’t recognise you because, well, why would she? Joey: Uh, okay, and then you buzz Ross and I. Joey: You be Mr. Gonzalez, and I’ll be uh, Mr. Wong. Ross: Diverse. The Stripper: Did anybody call for security? Chandler: You be cool. The Stripper: Okay, which one of you guys is Gunther Central-Perk?  Hey, Joey? Ross: Where’s my ring? My dead grandmother’s wedding ring? Where is it? Where is it?
+Énoncé: Chandler: Way to be cool, man.",0
+43,2,Monica,neutral,The players.,"Contexte: Monica: Oh, I was thinking about having people over for the game. Joey: Oh yeah, who’s playing?
+Énoncé: Monica: The players.",0
+68,8,Joey,neutral,I don't know.,"Contexte: Rachel: Come on Joey!!! Joey: Rach, I told you everything I knew last night! Joey: Look, it's not that big of a deal, so Monica and Chandler are doing it. Rachel: I can't believe you would say that! Joey: Sorry. Monica and Chandler are making love. Rachel: No! I mean come on! This is a Joey: I don't know. Rachel: Is he romantic with her?
+Énoncé: Joey: I don't know.",0
+116,5,Joey,sadness,"Good luck, and uh, take care, huh?","Contexte: Lydia: She's not much of a phone person. Joey: Yeah, so, uh, so, uh, what's the deal with this father guy, I mean, if someone was havin' my baby somewhere, I'd wanna know about it, you know? Lydia: Hey, Knick fan, am I interested in your views on fatherhood? Uh, no. Joey: Ok, look, maybe I should just go. Lydia: Maybe you should.
+Énoncé: Joey: Good luck, and uh, take care, huh?",4
+118,4,Chandler,sadness,"Well, it just hurts so bad. I uh","Contexte: Dana: I’m sorry Chandler, y’know you are such a sweet guy and I, I don’t want to hurt you. Dana: Oh, I wish there was something I can do to make you feel better. Chandler: No-no—Really?! Dana: Of course!
+Énoncé: Chandler: Well, it just hurts so bad. I uh",4
+84,1,Joey,anger,Nothing!,"Contexte: Chandler: What’s wrong with you?
+Énoncé: Joey: Nothing!",3
+12,0,Ross,anger,"What’s all this about you guys fighting?! Is this really over a room?! I mean, that is so silly!","Contexte: aucun
+Énoncé: Ross: What’s all this about you guys fighting?! Is this really over a room?! I mean, that is so silly!",3
+182,7,Phoebe,surprise,Whoa!,"Contexte: Phoebe: Thank you, Happy Holidays. Phoebe: Now, that's trash. Young lady, you can't…  Hey! Stop that young lady, she donated trash! Phoebe: Hey!! Phoebe: The charity's on fire! Phoebe: Help! Phoebe: Oh good! Phoebe: Thank you, I need that.
+Énoncé: Phoebe: Whoa!",2
+169,7,Monica,neutral,She’s not pregnant. It’s Rachel. Rachel’s the one who’s pregnant.,"Contexte: Monica: Oh my God! Joey! Phoebe: Hell yeah! I’ll marry you! Monica: You can’t marry him! Phoebe: Hey lady, your day’s over! It’s my turn! Monica: Phoebe! Joey: Why?! Why can’t she marry me?! Phoebe: I can and I will!
+Énoncé: Monica: She’s not pregnant. It’s Rachel. Rachel’s the one who’s pregnant.",0
+65,0,Chandler,neutral,I have no name.,"Contexte: aucun
+Énoncé: Chandler: I have no name.",0
+77,1,Monica,neutral,"When Mom and Dad drove you to the hospital to get your nose fixed, I swam into the lake and fished it out.","Contexte: Ross: Okay, where in the hell did you get that?!
+Énoncé: Monica: When Mom and Dad drove you to the hospital to get your nose fixed, I swam into the lake and fished it out.",0
+15,2,Phoebe,joy,Okay!,"Contexte: Phoebe: Yeah! Sure! Yep!  Oh, y'know what? If I heard a shot right now, I'd throw my body on you. Gary: Oh yeah? Well maybe you and I should take a walk through a bad neighborhood.
+Énoncé: Phoebe: Okay!",1
+41,4,Rachel,anger,It’s Joshua.,"Contexte: Monica: So, we did okay at the strip club, right? Chandler: Oh yeah, that was great. Thanks to you, the hottest cocktail waitress there is quitting to teach the third grade! Rachel: I can’t believe it! He still hasn’t called. Phoebe: Who, Josh?
+Énoncé: Rachel: It’s Joshua.",3
+28,5,Phoebe,neutral,"Well, it’s a long story.","Contexte: Man: Oh uh, up or down? Phoebe: Oh down please.  I-I hate to be a ball buster can I just do it? Man: Could you press up too please? Phoebe: Sure! I feel so bad for you. I broke my leg once too. Man: Oh yeah? How’d yours happen?
+Énoncé: Phoebe: Well, it’s a long story.",0
+244,1,Phoebe,neutral,"Okay, well maybe not on those levels.","Contexte: Ross: Phoebe, she doesn’t know that you sneak out every night, she doesn’t know that you sneak back every morning, and she doesn’t know that you’ve been living with your Grandmother’s for a week now.
+Énoncé: Phoebe: Okay, well maybe not on those levels.",0
+258,12,Chandler,joy,"Oh yes! Bye Bye Birdie, starring Joseph Stalin. Joseph Stalin is the Fiddler on the Roof.","Contexte: Joey: Y'know, Joey makes me sound like I'm, I dunno, this big. Joey: Which I'm not. Chandler: Joe...Joe...Joe...Stalin? Joey: Stalin...Stalin...do I know that name? It sounds familiar. Chandler: Well, it does not ring a bell with me... Joey: Joe Stalin. Y'know, that's pretty good. Chandler: Might wanna try Joseph. Joey: Joseph Stalin. I think you'd remember that!
+Énoncé: Chandler: Oh yes! Bye Bye Birdie, starring Joseph Stalin. Joseph Stalin is the Fiddler on the Roof.",1
+249,1,Rachel,neutral,"Oh, you got me.","Contexte: Mr. Kaplan: Eh.
+Énoncé: Rachel: Oh, you got me.",0
+200,1,Joey,anger,It was in my room all night!,"Contexte: Joey: I don’t get it!
+Énoncé: Joey: It was in my room all night!",3
+240,3,Jessica Lockhart,sadness,"Oh, my baby!","Contexte: Dina: I’m going to keep dating him Mother, and there’s nothing you can do about it! Jessica Lockhart: Oh yes there is! Dina: What are you going to do? Kill him? Like you did with Charles?!
+Énoncé: Jessica Lockhart: Oh, my baby!",4
+88,1,Phoebe,joy,"Oh, oh! It's on again!","Contexte: Host: Welcome everybody, welcome to Amazing Discoveries!
+Énoncé: Phoebe: Oh, oh! It's on again!",1
+133,14,Ross,neutral,"Well, yeah.","Contexte: Bonnie: Okay, I’ll see you in our room. Ross: Yeah. Rachel: Oh my God. Ross: I know. Ross: Okay, I gotta go. Rachel: Whoa! What?! Why?! Ross: Well, I-I gotta go break up with Bonnie. Rachel: Here?! Now?!
+Énoncé: Ross: Well, yeah.",0
+168,18,Chandler,neutral,Marry me.,"Contexte: The Stripper: What’s he talking about? Joey: There was a ring, in a box, on my nightstand, after you left, it was gone! The Stripper: Wait, you guys think I stole some ring? Ross: We know you took so just-just save yourself the time and confess! The Stripper: Okay, who are you? The Stripper: The Hardy boys? The Stripper: Look, I don’t need to steal some stupid ring, all right? The Stripper: I make $1,600 a week doing what I do; any of you guys make that?
+Énoncé: Chandler: Marry me.",0
+107,2,Rachel,joy,"Do you still have that, um, Navy uniform?","Contexte: Rachel: Honey, I was wondering.... Ross: Hmm?
+Énoncé: Rachel: Do you still have that, um, Navy uniform?",1
+17,30,Rachel,anger,"Okay, well you are just gonna have too, okay.","Contexte: Rachel: All right, look, here’s the bottom line Ross, this is fixable, if we act fast, okay. Rachel: So, I’ll invite him to brunch tomorrow and you can make nice. Ross: Look, honey, I have tried to make nice, it doesn’t work. Rachel: Okay, look, Ross, I realise that my Father is difficult, but that’s why you have got to be the bigger man here. Ross: Look sweetie, I could be the bigger man, I could be the biggest man, I could be a big, huge, giant man, and it still wouldn’t make any difference, except that I could pick your Father up and say ‘Like me! Ross: Like me tiny doctor!’ Rachel: Okay, well can’t you just try it one more time Ross? For me? For me? Ross: Rachel one brunch is not gonna solve anything. You gotta face it, okay we’re never gonna get along.
+Énoncé: Rachel: Okay, well you are just gonna have too, okay.",3
+132,14,Joey,neutral,"He’s a patient of mine, I’ve been treating him for years!","Contexte: Joey: Uh, she’s with me.  Dr. Drake Remoray. Nurse: Dr. Drake who? Joey: Remoray. It’s Portuguese. We need that information. I’m a doctor. Nurse: A doctor at this hospital? Joey: Damnit woman we’re losing precious time! Now do you want this man’s blood on your head? Phoebe: Hands. Joey: Hands! Joey: It is absolutely essential that you tell me what room the man my assistant described is staying in.
+Énoncé: Joey: He’s a patient of mine, I’ve been treating him for years!",0
+240,6,Dina,sadness,Can I get some ice here?!,"Contexte: Dina: I’m going to keep dating him Mother, and there’s nothing you can do about it! Jessica Lockhart: Oh yes there is! Dina: What are you going to do? Kill him? Like you did with Charles?! Jessica Lockhart: Oh, my baby! Joey: That was a great scene! And-and-and that slap looks so real! How do you do that? Cecilia: Oh, just years of experience.
+Énoncé: Dina: Can I get some ice here?!",4
+105,1,Phoebe,fear,No! No!! It’s me! It’s me! I-I didn’t want to make any noise!,"Contexte: Phoebe: Ow! My ass. Okay. Okay.  Oh, shhh!
+Énoncé: Phoebe: No! No!! It’s me! It’s me! I-I didn’t want to make any noise!",6
+20,3,Joey,neutral,"See look,","Contexte: Rachel: It's not a purse! It's a shoulder bag. Joey: It looks like a women's purse. Rachel: No Joey, look. Trust me, all the men are wearing them in the spring catalog. Look.  See look,
+Énoncé: Joey: See look,",0
+147,5,Monica,anger,"Come on, I'll only use my left hand, huh?","Contexte: Chandler: Shut-out!! Monica: Where are you guys going? Come on, one more game! Joey: Uh, it's 2:30 in the morning! Chandler: Yeah, get out! Monica: You guys are always hanging out in my apartment!
+Énoncé: Monica: Come on, I'll only use my left hand, huh?",3
+137,6,Joey,neutral,Huh? Uh,"Contexte: Chandler: I’m full, and yet I know if I stop eating this, I’ll regret it. Joey: Hey! Rachel: Hey! Joey: What do you got there? Rachel: Oh it’s umm, it’s tofu cake. Do you want some? Chandler: What are you doing tonight?
+Énoncé: Joey: Huh? Uh",0
+252,9,Chandler,neutral,If you bring this up now you’re gonna wreck the best thing that even happened to you.,"Contexte: Ross: Fine! Ross: Fine! Ross: But this break-up was not all my fault, and she, she says here,  “If you accept full responsibility...”  Full responsibility! Ross: “...I can begin to trust you again. Ross: Does that seem like something you can do. Ross: Does it?! Joey: No? Chandler: Look, Ross, you have what you want, you’re back with Rachel.
+Énoncé: Chandler: If you bring this up now you’re gonna wreck the best thing that even happened to you.",0
+21,1,Duncan,neutral,"No, but it'll be OK, they're pretty cool, my brother's straight so. . .","Contexte: Phoebe: So, um, have you told your parents?
+Énoncé: Duncan: No, but it'll be OK, they're pretty cool, my brother's straight so. . .",0
+49,1,Chandler,joy,Hi!,"Contexte: Monica: Hi!
+Énoncé: Chandler: Hi!",1
+111,13,Ross,surprise,You're kidding.,"Contexte: Chandler: Really stupid. Mrs. Bing: Really stupid. Mrs. Bing: And I don't even know how it happened. Mrs. Bing: I'm sorry, honey, I promise it will never happen again. Mrs. Bing: Are we okay now? Chandler: Yeah. No. No... Ross: Ah, the forbidden love of a man and his door. Joey: Shh. He did it. He told her off, and not just about the kiss, about everything.
+Énoncé: Ross: You're kidding.",2
+170,0,Joey,surprise,"Oh my God, you’re back!","Contexte: aucun
+Énoncé: Joey: Oh my God, you’re back!",2
+145,7,Chandler,neutral,"Man to uh, me.","Contexte: Chandler: Hey ladies! What are you in here for? Gary: Hey Chandler, what are you doing here? Chandler: Gary, I'm here to report a crime. Gary: Yeah? Chandler: It is a crime that you and I don't spend more time together. Gary: What's up? Chandler: Well, I heard that you thinking about asking Phoebe to move in with you and I thought maybe, we should have a talk.
+Énoncé: Chandler: Man to uh, me.",0
+226,1,Rachel,joy,Good.,"Contexte: Phoebe: So how are things going with Paul?
+Énoncé: Rachel: Good.",1
+262,15,Pete,joy,I bought a restaurant and I would like you to be the head chef.,"Contexte: Monica: Oh, these are gonna go in my permanent collection. Monica: You want some coffee? Pete: Yeah, sure, that’d be great. Monica: Regular or decaf? Pete: Ah, which ever is closest. Monica: Okay. Pete: So ask me what I did today. Monica: So what did you do today Pete?
+Énoncé: Pete: I bought a restaurant and I would like you to be the head chef.",1
+69,2,Chandler,neutral,Who's he sleeping with?,"Contexte: Chandler: Excuse me, look, we've been here for over an hour, and a lot of people less sick than my friend have gone in. Chandler: I mean, that guy with the toe thing?
+Énoncé: Chandler: Who's he sleeping with?",0
+71,11,Joey,neutral,"So there you go, that’s me.","Contexte: The Director: Oh that’s great! Okay, well I’ve heard everything I need to hear. I just need to uh, Leslie The Casting Director: Joey, this is the awkward part. Joey: Oh! Joey: Hey right! Joey: Not a problem. Joey: I totally understand. Joey: You need to y’know make sure I don’t have any horrible scars or tattoos. Joey: Don’t you worry. I have nothing to hide.
+Énoncé: Joey: So there you go, that’s me.",0
+41,5,Monica,surprise,"What, he doesn’t like Josh?","Contexte: Monica: So, we did okay at the strip club, right? Chandler: Oh yeah, that was great. Thanks to you, the hottest cocktail waitress there is quitting to teach the third grade! Rachel: I can’t believe it! He still hasn’t called. Phoebe: Who, Josh? Rachel: It’s Joshua.
+Énoncé: Monica: What, he doesn’t like Josh?",2
+169,6,Phoebe,anger,I can and I will!,"Contexte: Monica: Oh my God! Joey! Phoebe: Hell yeah! I’ll marry you! Monica: You can’t marry him! Phoebe: Hey lady, your day’s over! It’s my turn! Monica: Phoebe! Joey: Why?! Why can’t she marry me?!
+Énoncé: Phoebe: I can and I will!",3
+125,21,Rachel,sadness,I’m sorry Joey.,"Contexte: Joey: Canceled?! Joey: Like they’re taking it off the air? Joey: Ohh. Joey: All right, see you Monday. Joey: We’re not even shootin’ them anymore?!! Joey: All right, bye! Joey: They canceled Mac and C.H.E.E.S.E! Phoebe: Sorry.
+Énoncé: Rachel: I’m sorry Joey.",4
